@@ -1,0 +1,63 @@
+/* Custom hover effect */
+.nav-item .nav-link:hover {
+    background-color: #3C3D37;
+    border-radius: 3px;
+    transition: background-color 0.3s ease-in-out;
+}
+
+body {
+    background-color: #000; /* Pure black */
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  .section-title {
+    text-align: center;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+  }
+  
+  .section-subtitle {
+    color: #ccc;
+    max-width: 700px;
+    margin: 0 auto;
+  }
+  .plan-img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+  }
+  .trainer-card {
+    background-color: #1a1a1a;
+    color: white;
+    border: none;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 12px;
+  }
+  
+  .trainer-card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.15);
+  }
+  
+  .trainer-img {
+    height: 320px;
+    object-fit: cover;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+  }
+  
+  .card-title {
+    font-weight: 600;
+    margin-top: 10px;
+  }
+  
+  .card-text {
+    font-size: 15px;
+    color: #ccc;
+  }
+
+  footer a:hover {
+    text-decoration: underline;
+    color: #f0f0f0;
+}

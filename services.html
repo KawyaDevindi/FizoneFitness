@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>FitZone.lk</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" type="text/css" href="bootstrap-5.3.3-dist/css/bootstrap.css">
+
+    <!-- AOS Library -->
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+
+    <!-- Link to the services.css file -->
+    <link rel="stylesheet" type="text/css" href="services.css">
+
+    <!-- Font Awesome for icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg bg-black navbar-dark sticky-top">
+    <div class="container">
+        <!-- Logo and Website Name -->
+        <a class="navbar-brand d-flex align-items-center" href="#">
+            <img src="logo.jpg" alt="logo" width="150px" height="150px" class="me-5">
+            <span class="fw-bold display-6">FitZone Fitness</span>
+        </a>
+        
+        <!-- Mobile Toggle Button -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navbar Links -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item mx-2">
+              <a class="nav-link active fw-bold" href="home.html" onclick="setActive(this)">Home</a>
+            </li>
+            <li class="nav-item mx-2">
+              <a class="nav-link active fw-bold" href="aboutus.html" onclick="setActive(this)">About Us</a>
+            </li>
+            <li class="nav-item dropdown mx-2">
+              <a class="nav-link dropdown-toggle active fw-bold" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                Services
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#group_training">Trainings</a></li>
+                <li><a class="dropdown-item" href="#nutrition">Nutrition Plans</a></li>
+                <li><a class="dropdown-item" href="#trainers">Trainers</a></li>
+              </ul>
+            </li>
+            
+            <li class="nav-item mx-2">
+              <a class="nav-link active fw-bold" href="membership.html" onclick="setActive(this)">Membership</a>
+            </li>
+            <li class="nav-item mx-2">
+              <a class="nav-link active fw-bold" href="contactus.html" onclick="setActive(this)">Contact Us</a>
+            </li>
+            <li class="nav-item mx-2">
+              <a class="nav-link active fw-bold" href="others.html" onclick="setActive(this)">Others</a>
+            </li>
+          </ul>
+        </div>
+        
+       
+    </div>
+</nav>
+
+<!-- Bootstrap JS (for Navbar Toggle on Mobile) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<section id="group_training">
+<h1 data-aos="fade-down"><center>Our Programs</center></h1>
+</section>
+
+<div class="container my-5 p-4 bg-secondary-subtle rounded shadow">
+  <div class="row align-items-center">
+    <!-- Text Column -->
+    <div class="col-md-6">
+      <h2 class="text-dark" data-aos="fade-down">GROUP TRAINING</h2>
+      <p class="text-black">
+        Group Training is a fun and energetic way to stay fit and motivated. Whether you're dancing your heart out in a Zumba session or building strength and agility through Functional Training, our classes are designed to suit all fitness levels. Led by experienced instructors, each workout helps you stay on track, burn calories, and enjoy the supportive energy of a group setting.
+      </p>
+      <a href="contactus.html" class="btn btn-dark mt-3 fw-semibold">CONTACT US NOW</a>
+    </div>
+
+    <!-- Image Column -->
+    <div class="col-md-6 text-center" data-aos="fade-up">
+      <img src="gt.webp" class="img-fluid rounded" alt="Group Exercise Class">
+    </div>
+  </div>
+</div>
+
+<div class="container my-5 p-4 bg-secondary-subtle rounded shadow">
+  <div class="row align-items-center">
+    <!-- Image Column -->
+    <div class="col-md-6 text-center" data-aos="fade-up">
+      <img src="pe1.webp" class="img-fluid rounded" alt="Group Exercise Class">
+    </div>
+
+    <!-- Text Column -->
+    <div class="col-md-6">
+      <h2 class="text-dark" data-aos="fade-down">PERSONAL TRAINING</h2>
+      <p class="text-black">
+        Personal Training offers one-on-one coaching tailored to your unique fitness goals. Whether you're aiming to lose weight, build muscle, or improve overall health, our certified trainers will guide and support you every step of the way with personalized workouts and expert advice.
+      </p>
+      <a href="contactus.html" class="btn btn-dark mt-3 fw-semibold">CONTACT US NOW</a>
+    </div>
+  </div>
+</div>
+
+<div class="container my-5 p-4 bg-secondary-subtle rounded shadow">
+  <div class="row align-items-center">
+    <!-- Text Column -->
+    <div class="col-md-6">
+      <h2 class="text-dark" data-aos="fade-down">YOGA SESSION</h2>
+      <p class="text-black">
+        Experience the perfect blend of mindfulness and movement with our rejuvenating yoga sessions at FitZone. Designed for all fitness levels, our classes focus on enhancing flexibility, improving posture, and promoting inner calm. Whether you're seeking stress relief, better mobility, or a stronger connection between mind and body, our expert-led yoga sessions offer a supportive space to restore balance and boost your well-being.</p>
+      </p>
+      <a href="contactus.html" class="btn btn-dark mt-3 fw-semibold">CONTACT US NOW</a>
+    </div>
+
+    <!-- Image Column -->
+    <div class="col-md-6 text-center" data-aos="fade-up">
+      <img src="yo.avif" class="img-fluid rounded" alt="Group Exercise Class">
+    </div>
+  </div>
+</div><br><br><br>
+
+<section id="nutrition">
+<div class="container">
+  <h2 class="mb-4 text-center" data-aos="fade-down">Fitness & Nutrition Plans</h2>
+</div></section><br><br>
+
+  <!-- Tabs -->
+  <ul class="nav nav-tabs" id="planTabs" role="tablist">
+    <li class="nav-item" role="presentation">
+      <button class="nav-link" id="fitness-tab" data-bs-toggle="tab" data-bs-target="#fitness" type="button" role="tab">Fitness Plan</button>
+    </li>
+    <li class="nav-item" role="presentation">
+      <button class="nav-link active" id="nutrition-tab" data-bs-toggle="tab" data-bs-target="#nutrition" type="button" role="tab">Nutrition Plan</button>
+    </li>
+  </ul>
+
+  <!-- Tab Content -->
+  <div class="tab-content border border-top-0 p-4 bg-black rounded-bottom" id="planTabsContent">
+    
+    <!-- Fitness Tab -->
+    <div class="tab-pane fade" id="fitness" role="tabpanel">
+      <div class="row">
+        <div class="col-md-8">
+          <h4>General Fitness Plan</h4>
+          <ul>
+            <li><strong>Monday:</strong> Full Body Strength Training (45 min)</li>
+            <li><strong>Tuesday:</strong> Cardio + Stretching (30 min walk + 15 min stretch)</li>
+            <li><strong>Wednesday:</strong> Rest or Yoga</li>
+            <li><strong>Thursday:</strong> Upper Body Workout (Pushups, Pullups, Dumbbells)</li>
+            <li><strong>Friday:</strong> Cardio Intervals (Jump rope + HIIT)</li>
+            <li><strong>Saturday:</strong> Core Focus (Planks, Crunches, Leg Raises)</li>
+            <li><strong>Sunday:</strong> Outdoor Activity (Cycling, Swimming, etc.)</li>
+          </ul>
+          <a href="fitness-handbook.pdf" class="btn btn-primary" download>Download PDF</a>
+        </div>
+        <section id="nutrition">
+        <div class="col-md-4 d-none d-md-block">
+          <img src="ft.webp" alt="Fitness Plan" class="plan-img">
+        </div></section>
+      </div>
+    </div>
+
+    <!-- Nutrition Tab -->
+    <div class="tab-pane fade show active" id="nutrition" role="tabpanel" data-aos="fade-up">
+      <div class="row">
+        <div class="col-md-8">
+          <h4>Weight Loss Nutrition Plan</h4>
+          <ul>
+            <li><strong>Breakfast:</strong> Greek yogurt with granola and berries</li>
+            <li><strong>Snack:</strong> Apple slices with almond butter</li>
+            <li><strong>Lunch:</strong> Grilled chicken salad with olive oil and vinegar</li>
+            <li><strong>Dinner:</strong> Steamed fish with quinoa and vegetables</li>
+            <li><strong>Drinks:</strong> Green tea and plenty of water</li>
+          </ul>
+          <h4>Muscle Gain Nutrition Plan</h4>
+          <ul>
+            <li><strong>Breakfast:</strong> Oats with protein powder, banana, and peanut butter</li>
+            <li><strong>Snack:</strong> Hard-boiled eggs and a protein bar</li>
+            <li><strong>Lunch:</strong> Grilled chicken breast, brown rice, and broccoli</li>
+            <li><strong>Snack:</strong> Greek yogurt with honey and almonds</li>
+            <li><strong>Dinner:</strong> Lean beef with sweet potatoes and green beans</li>
+            <li><strong>Pre-bed:</strong> Cottage cheese or casein protein shake</li>
+          </ul>
+          <a href="Nutritional-Booklet.pdf" class="btn btn-success" download>Download PDF</a>
+        </div>
+        <div class="col-md-4 d-none d-md-block">
+          <img src="nu.jpg" alt="Nutrition Plan" class="plan-img">
+        </div>
+      </div>
+    </div>
+
+    
+  </div><br><br><br>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<section id="trainers">
+<div class="container py-5">
+  <h2 class="section-title" data-aos="fade-down">Meet Our Trainers</h2>
+  <p class="section-subtitle text-center mb-5" data-aos="fade-left" data-aos-delay="400">Dedicated professionals who guide, motivate, and support individuals to achieve their fitness goals safely and effectively.</p>
+</div></section>
+
+  <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+
+    <!-- Trainer 1 -->
+    <div class="col" data-aos="zoom-in" data-aos-delay="200">
+      <div class="card trainer-card h-100 ">
+        <img src="tr1.webp" class="card-img-top trainer-img" alt="Sarrani Tillakaratne">
+        <div class="card-body">
+          <h4 class="card-title">💪 Sarrani Tillakaratne</h4><br>
+          <p class="fw-bold text-center"> Certified Strength Coach</p>
+          <ul>
+            <li>10+ years in weight training & performance fitness</li>
+            <li>ISSA/ACE Certified Personal Trainer</li>
+            <li>Specialized in strength and hypertrophy programs</li>
+            <li> Experience working with athletes and rehabilitation clients</li>
+            <li> Nutritional coaching background</li>
+            <li>Conducts strength bootcamps and personal coaching sessions</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Trainer 2 -->
+    <div class="col" data-aos="zoom-in" data-aos-delay="200">
+      <div class="card trainer-card h-100">
+        <img src="tr5.jpg" class="card-img-top trainer-img" alt="Madushan Shavinda">
+        <div class="card-body">
+          <h4 class="card-title">🔥 Madushan Shavinda</h4><br>
+          <p class="fw-bold text-center">HIIT & Endurance Specialist</p>
+          <ul>
+            <li>HIIT Level 2 Certification</li>
+            <li>Background in sports performance training</li>
+            <li>Expertise in fat-loss programs & metabolic conditioning</li>
+            <li>Trained in bodyweight & calisthenic routines</li>
+            <li> Focus on progressive overload and stamina building</li>
+            <li> Personalized transformation coaching</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Trainer 3 -->
+    <div class="col" data-aos="zoom-in" data-aos-delay="200">
+      <div class="card trainer-card h-100">
+        <img src="tr3.jpg" class="card-img-top trainer-img" alt="Dulanga Hettiarachchi">
+        <div class="card-body">
+          <h4 class="card-title">🧘‍♂️ Dulanga Rathnayake</h4><br>
+          <p class="fw-bold text-center">Yoga & Flexibility Trainer</p>
+          <ul>
+            <li>Certified RYT 200/500 Yoga Instructor</li>
+            <li>Deep knowledge in mindfulness & meditation techniques</li>
+            <li>Certified in mobility and functional movement</li>
+            <li>Experience with clients recovering from joint issues</li>
+            <li>Combines yoga with light resistance & Pilates</li>
+            <li>Conducts group wellness & de-stress sessions</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Trainer 4 -->
+    <div class="col" data-aos="zoom-in" data-aos-delay="200">
+      <div class="card trainer-card h-100">
+        <img src="tr4.jpg" class="card-img-top trainer-img" alt="Tarja De Silva">
+        <div class="card-body">
+          <h4 class="card-title">🏋️‍♀️ Tarja De Silva</h4><br>
+          <p class="fw-bold text-center">Functional Training & Injury Recovery Expert</p>
+          <ul>
+            <li>Certified Functional Trainer (e.g., FMS, NASM CES)</li>
+            <li>Background in physiotherapy & injury prevention</li>
+            <li>Specialist in prehab and post-rehab training</li>
+            <li>Expertise in pain-free mobility & core strengthening</li>
+            <li>Works with aging populations & injury-prone athletes</li>
+            <li>Conducts corrective exercise workshops</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+  </div><br><br>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+  <footer class="text-white pt-5 pb-3" style="background: url('bac.jpg') no-repeat center center / cover;">  
+    <div class="container">
+      <div class="row">
+  
+        <!-- Logo and Tagline -->
+        <div class="col-md-3 mb-4">
+          <h1 class="display-1 fw-bold"><font style="font-style: italic;">FZ</font></h1>
+          <h5><font style="font-weight: bolder; font-family: Georgia, 'Times New Roman', Times, serif;"></font>FitZone Fitness Center</h5>
+          <p class="fst-italic">Stay fit, Stay Healthy Your Target Here!</p>
+        </div>
+  
+        <!-- Quick Links -->
+        <div class="col-md-3 mb-4">
+          <h5 class="fw-bold">Quick links</h5>
+          <ul class="list-unstyled">
+            <li><a href="home.html" class="text-white text-decoration-none">› Home</a></li>
+            <li><a href="aboutus.html" class="text-white text-decoration-none">› About Us</a></li>
+            <li><a href="#" class="text-white text-decoration-none">› Services</a></li>
+            <li><a href="membership.html" class="text-white text-decoration-none">› Membership</a></li>
+            <li><a href="contactus.html" class="text-white text-decoration-none">› Contact Us</a></li>
+            <li><a href="others.html" class="text-white text-decoration-none">› Others</a></li>
+          </ul>
+        </div>
+  
+        <!-- Contact Info -->
+        <div class="col-md-3 mb-4">
+          <h5 class="fw-bold">Information</h5>
+          <p>📞 077 675 8776</p>
+          <p>📍 Kurunegala, Sri Lanka</p>
+          <p>📧 Info@fitzone.lk</p>
+          <p>🕒 Monday to Sunday 6am–9.30pm</p>
+        </div>
+
+        <!-- Social Media -->
+      <div class="col-md-3 mb-4">
+        <h5 class="fw-bold">Social Media</h5>
+        <a href="https://web.facebook.com/" class="btn btn-outline-light btn-sm rounded-circle me-2"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/" class="btn btn-outline-light btn-sm rounded-circle"><i class="fab fa-instagram"></i></a>
+      </div>
+
+  
+      </div>
+  
+      <!-- Copyright -->
+      <div class="text-center mt-4 border-top pt-3 small">
+        Copyright © 2025 FitZoneFitnessCenter | All Rights Reserved
+    </div>
+  </footer>
+
+  <script>
+    AOS.init({
+      duration: 1000, // Animation duration in ms
+      once: true // Only animate once when scrolling down
+    });
+  </script>
+
+</body>
+</html>

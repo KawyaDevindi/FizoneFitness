@@ -1,0 +1,17 @@
+.nav-item .nav-link:hover {
+    background-color: #3C3D37;
+    border-radius: 3px;
+    transition: background-color 0.3s ease-in-out;
+}
+
+body {
+    background-color: black;
+    color: white;
+    text-align: center;
+  }
+ 
+
+footer a:hover {
+    text-decoration: underline;
+    color: #f0f0f0;
+}

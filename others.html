@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>FitZone.lk</title>
+
+    
+
+    <!-- AOS Library -->
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    
+    <!-- Link to the services.css file -->
+    <link rel="stylesheet" type="text/css" href="others.css">
+
+<!-- Font Awesome for icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+  .payment-form {
+    max-width: 600px;
+    margin: auto;
+    background: #fff;
+    color: black;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  }
+  .payment-form h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-weight: bold;
+    color: #1d3557;
+  }
+  .btn-orange {
+    background-color: #FFD95F;
+    color: black;
+    font-weight: bold;
+  }
+  .btn-orange:hover {
+    background-color: #FFB22C;
+  }
+  .payment-form label {
+    text-align: left;
+    display: block;
+  }
+</style>
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav class="navbar navbar-expand-lg bg-black navbar-dark sticky-top">
+    <div class="container">
+        <!-- Logo and Website Name -->
+        <a class="navbar-brand d-flex align-items-center" href="#">
+            <img src="logo.jpg" alt="logo" width="150px" height="150px" class="me-5">
+            <span class="fw-bold display-6">FitZone Fitness </span>
+        </a>
+        
+        <!-- Mobile Toggle Button -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navbar Links -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item mx-2">
+              <a class="nav-link active fw-bold" href="home.html" onclick="setActive(this)">Home</a>
+            </li>
+            <li class="nav-item mx-2">
+              <a class="nav-link active fw-bold" href="aboutus.html" onclick="setActive(this)">About Us</a>
+            </li>
+            <li class="nav-item dropdown mx-2">
+              <a class="nav-link dropdown-toggle active fw-bold" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                Services
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="services.html#group_training">Trainings</a></li>
+                <li><a class="dropdown-item" href="services.html#nutrition">Nutrition Plans</a></li>
+                <li><a class="dropdown-item" href="services.html#trainers">Trainers</a></li>
+              </ul>
+            </li>
+            <li class="nav-item mx-2">
+              <a class="nav-link active fw-bold" href="membership.html" onclick="setActive(this)">Membership</a>
+            </li>
+            <li class="nav-item mx-2">
+              <a class="nav-link active fw-bold" href="contactus.html" onclick="setActive(this)">Contact Us</a>
+            </li>
+            <li class="nav-item mx-2">
+              <a class="nav-link active fw-bold" href="#" onclick="setActive(this)">Others</a>
+            </li>
+          </ul>
+        </div>
+        
+    </div>
+</nav>
+
+<!-- Bootstrap JS (for Navbar Toggle on Mobile) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<div class="container py-4">
+    <h2 class="text-center mb-4">Nutrition Shop</h2>
+  
+    <!-- Product List -->
+    <div class="row" id="product-list">
+      <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+        <div class="card">
+          <img src="c6.jpg" class="card-img-top product-img" alt="Protein Powder">
+          <div class="card-body">
+            <h5 class="card-title">L-Glutaminer</h5>
+            <p>Recovery and immune support</p>
+            <p class="Fw- fw-bold">Rs. 4500</p>
+            <button class="btn btn-warning" onclick="addToCart('L-Glutaminer', 4500)">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      
+      <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+        <div class="card">
+          <img src="c5.jpg" class="card-img-top product-img" alt="Protein Powder">
+          <div class="card-body">
+            <h5 class="card-title">Multivitamins</h5>
+            <p>Overall health and immunity</p>
+            <p class="Fw- fw-bold">Rs. 3000</p>
+            <button class="btn btn-warning" onclick="addToCart('Multivitamins', 3000)">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+  
+      <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+        <div class="card" >
+          <img src="c4.jpg" class="card-img-top product-img" alt="Protein Powder">
+          <div class="card-body">
+            <h5 class="card-title">Creatine Monohydrate</h5>
+            <p>Strength and workout performance</p>
+            <p class="Fw- fw-bold">Rs. 4500</p>
+            <button class="btn btn-warning" onclick="addToCart('Creatine Monohydrate', 4500)">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <hr>
+  
+      <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+        <div class="card">
+          <img src="c3.jpg" class="card-img-top product-img" alt="Protein Powder">
+          <div class="card-body">
+            <h5 class="card-title">BCAA (Amino Acids)</h5>
+            <p>Recovery and fatigue reduction</p>
+            <p class="Fw- fw-bold">Rs. 6000</p>
+            <button class="btn btn-warning" onclick="addToCart('BCAA (Amino Acids)', 6000)">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+  
+      <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+        <div class="card">
+          <img src="c2.avif" class="card-img-top product-img" alt="Protein Powder">
+          <div class="card-body">
+            <h5 class="card-title">Pre-Workout Powder</h5>
+            <p>Energy and focus boost</p>
+            <p class="Fw- fw-bold">Rs. 7500</p>
+            <button class="btn btn-warning" onclick="addToCart('Pre-Workout Powder', 7500)">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+  
+      <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+        <div class="card">
+          <img src="c1.avif" class="card-img-top product-img" alt="Protein Powder">
+          <div class="card-body">
+            <h5 class="card-title">Whey Protein</h5>
+            <p>Helps with muscle growth and recovery</p>
+            <p class="Fw- fw-bold">Rs.9,000 </p>
+            <button class="btn btn-warning" onclick="addToCart('Whey Protein', 9000)">Add to Cart</button>
+          </div>
+        </div>
+      </div>  
+    </div>
+  
+    <hr><br><br>
+  
+    <!-- Cart Section -->
+    <h3 class="mb-3">Cart</h3>
+    <section id="payment">
+    <div class="table-responsive">
+      <table class="table table-bordered">
+        <thead>
+          <tr>
+            <th>Product</th>
+            <th>Quantity</th>
+            <th>Price</th>
+            <th>Total</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="cart-body">
+          <!-- Cart items go here -->
+        </tbody>
+      </table>
+    </div></section>
+    <div class="d-flex justify-content-end">
+      <h5>Total: Rs. <span id="cart-total">0</span></h5>
+    </div>
+    <div class="text-end mt-3">
+      <a href="#payment" class="btn btn-primary">Proceed to Checkout</a>
+    </div>
+  </div><br><br><br>
+  
+  <script>
+    let cart = [];
+  
+    function addToCart(name, price) {
+      const existing = cart.find(item => item.name === name);
+      if (existing) {
+        existing.quantity += 1;
+      } else {
+        cart.push({ name, price, quantity: 1 });
+      }
+      renderCart();
+    }
+  
+    function removeItem(name) {
+      cart = cart.filter(item => item.name !== name);
+      renderCart();
+    }
+  
+    function updateQuantity(name, value) {
+      const item = cart.find(i => i.name === name);
+      if (item && value > 0) {
+        item.quantity = parseInt(value);
+      }
+      renderCart();
+    }
+  
+    function renderCart() {
+      const body = document.getElementById('cart-body');
+      body.innerHTML = '';
+      let total = 0;
+      cart.forEach(item => {
+        const itemTotal = item.quantity * item.price;
+        total += itemTotal;
+        body.innerHTML += `
+          <tr>
+            <td>${item.name}</td>
+            <td><input type="number" value="${item.quantity}" min="1" onchange="updateQuantity('${item.name}', this.value)"></td>
+            <td>Rs. ${item.price}</td>
+            <td>Rs. ${itemTotal}</td>
+            <td><button class="btn btn-danger btn-sm" onclick="removeItem('${item.name}')">Remove</button></td>
+          </tr>
+        `;
+      });
+      document.getElementById('cart-total').textContent = total;
+    }
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+    <div class="payment-form">
+      <h2>Confirm & Pay</h2>
+      <form method="POST" action="others.php">
+        <div class="mb-3">
+          <label for="fullName" class="form-label">Full Name</label>
+          <input type="text" class="form-control" name="fullName" id="fullName" placeholder="Enter full name" required>
+        </div>
+  
+        <div class="mb-3">
+          <label for="address" class="form-label">Delivery Address</label>
+          <input type="text" class="form-control" name="address" id="address" placeholder="Enter delivery address" required>
+        </div>
+  
+        <div class="mb-3">
+          <label for="email" class="form-label">Email Address</label>
+          <input type="email" class="form-control" name="email" id="email" placeholder="Enter email">
+        </div>
+  
+        <div class="mb-3">
+          <label for="cardName" class="form-label">Cardholder Name</label>
+          <input type="text" class="form-control" name="cardName" id="cardName" placeholder="Name on card" required>
+        </div>
+  
+        <div class="mb-3">
+          <label for="cardNumber" class="form-label">Card Number</label>
+          <input type="text" class="form-control" name="cardNumber" id="cardNumber" placeholder="XXXX-XXXX-XXXX" required>
+        </div>
+  
+        <div class="row">
+          <div class="col-md-6 mb-3">
+            <label for="expiryDate" class="form-label">Expiry Date</label>
+            <input type="text" class="form-control" name="expiryDate" id="expiryDate" placeholder="MM/YY" required>
+          </div>
+          <div class="col-md-6 mb-3">
+            <label for="cvv" class="form-label">CVV</label>
+            <input type="text" class="form-control" name="cvv" id="cvv" placeholder="CVV" required>
+          </div>
+        </div>
+  
+        <button type="submit" class="btn btn-orange w-100">Proceed to Payment</button>
+      </form>
+    </div><br><br><br><br>
+  
+  <script>
+    document.getElementById('paymentForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert("Payment Successful! 🎉 Thank you for shopping at FitZone.");
+      window.location.href = "others.html"; // Redirect after payment
+    });
+  </script>
+  
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  
+
+<footer class="text-white pt-5 pb-3" style="background: url('bac.jpg') no-repeat center center / cover;">  
+    <div class="container">
+      <div class="row">
+  
+        <!-- Logo and Tagline -->
+        <div class="col-md-3 mb-4">
+          <h1 class="display-1 fw-bold"><font style="font-style: italic;">FZ</font></h1>
+          <h5><font style="font-weight: bolder; font-family: Georgia, 'Times New Roman', Times, serif;"></font>FitZone Fitness Center</h5>
+          <p class="fst-italic">Stay fit, Stay Healthy Your Target Here!</p>
+        </div>
+  
+        <!-- Quick Links -->
+        <div class="col-md-3 mb-4">
+          <h5 class="fw-bold">Quick links</h5>
+          <ul class="list-unstyled">
+            <li><a href="home.html" class="text-white text-decoration-none">› Home</a></li>
+            <li><a href="aboutus.html" class="text-white text-decoration-none">› About Us</a></li>
+            <li><a href="services.html" class="text-white text-decoration-none">› Services</a></li>
+            <li><a href="membership.html" class="text-white text-decoration-none">› Membership</a></li>
+            <li><a href="contactus.html" class="text-white text-decoration-none">› Contact Us</a></li>
+            <li><a href="#" class="text-white text-decoration-none">› Others</a></li>
+          </ul>
+        </div>
+  
+        <!-- Contact Info -->
+        <div class="col-md-3 mb-4">
+          <h5 class="fw-bold">Information</h5>
+          <p>📞 077 675 8776</p>
+          <p>📍 Kurunegala, Sri Lanka</p>
+          <p>📧 Info@fitzone.lk</p>
+          <p>🕒 Monday to Sunday 6am–9.30pm</p>
+        </div>
+
+        <!-- Social Media -->
+      <div class="col-md-3 mb-4">
+        <h5 class="fw-bold">Social Media</h5>
+        <a href="https://web.facebook.com/" class="btn btn-outline-light btn-sm rounded-circle me-2"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/" class="btn btn-outline-light btn-sm rounded-circle"><i class="fab fa-instagram"></i></a>
+      </div>
+
+      </div>
+  
+      <!-- Copyright -->
+      <div class="text-center mt-4 border-top pt-3 small">
+        Copyright © 2025 FitZoneFitnessCenter | All Rights Reserved
+    </div>
+  </footer>
+  
+<script>
+  AOS.init({
+    duration: 1000, // Animation duration in ms
+    once: true // Only animate once when scrolling down
+  });
+</script>
+
+
+</body>
+</html>

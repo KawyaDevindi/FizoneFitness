@@ -1,0 +1,141 @@
+body {
+  background-color: black;
+  color: white;
+  text-align: center;
+}
+
+/* Navbar hover */
+.nav-item .nav-link:hover {
+  background-color: #3C3D37;
+  border-radius: 3px;
+  transition: background-color 0.3s ease-in-out;
+}
+
+/* Cards */
+.card:hover {
+  transform: translateY(-5px);
+  transition: transform 0.3s ease;
+}
+/* Make all text black and clearly visible */
+.card-text, .card p, .card h6, .card span, .card small {
+  color: #000 !important;
+}
+
+/* Bold important labels */
+.card strong {
+  color: #000 !important;
+  font-weight: bold;
+}
+
+/* Package title */
+.card h4 {
+  color: #000 !important;
+  font-weight: bold;
+}
+
+/* Plan headers like "1 Month Plan" */
+.card h6 {
+  color: #f6a800 !important;
+  font-weight: bold;
+}
+
+/* Buy Now Button */
+.card .btn {
+  background-color: #000;
+  color: #fff;
+  font-weight: bold;
+  padding: 10px 20px;
+  border-radius: 6px;
+}
+
+.card .btn:hover {
+  background-color: #333;
+}
+
+/* Membership Section */
+.membership-section h2,
+.membership-section p {
+  color: whitesmoke;
+}
+
+/* Membership Card */
+.membership-card {
+  background-color: #F5F5F5 !important;
+  border-radius: 15px;
+  transition: 0.3s ease-in-out;
+}
+.membership-card:hover {
+  box-shadow: 0 0 20px rgba(0, 255, 174, 0.3);
+  transform: translateY(-5px);
+}
+.membership-card h1 {
+  font-style: italic;
+  font-size: 2rem;
+  color: #000;
+}
+.membership-card h5.card-title {
+  color: #ffcc70;
+  margin-top: 15px;
+}
+.membership-card p.price {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #2C3930;
+}
+.membership-card small {
+  display: block;
+  color: #5E686D;
+  margin-bottom: 1rem;
+}
+
+/* Buy Now Button */
+.btn-buy-now {
+  background-color: #000;
+  color: whitesmoke;
+  font-weight: bold;
+  border: none;
+}
+.btn-buy-now:hover {
+  background-color: #FFC145;
+  color: #000;
+}
+
+/* Horizontal Rule */
+hr.border-light {
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Membership Form */
+.membership-form-container {
+  background-color: #F5F5F5;
+  color: black;
+  padding: 40px;
+  border-radius: 15px;
+  max-width: 600px;
+  margin: 50px auto;
+}
+.membership-form-container h1 {
+  margin-bottom: 30px;
+}
+.membership-form-container input,
+.membership-form-container select {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+.membership-form-container button {
+  width: 100%;
+  background-color: #000;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.membership-form-container button:hover {
+  background-color: #FFC145;
+  color: #000;
+}

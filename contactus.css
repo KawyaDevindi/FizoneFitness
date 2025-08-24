@@ -1,0 +1,75 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    background-color: black;
+    color: white;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  /* Navigation Hover Effect */
+  .nav-item .nav-link:hover {
+    background-color: #3C3D37;
+    border-radius: 3px;
+    transition: background-color 0.3s ease-in-out;
+  }
+  .card {
+    border: none;
+    border-radius: 12px;
+    background-color: #BCCCDC;
+    transition: transform 0.3s ease;
+  }
+  
+  .card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  }
+  
+  
+  /* Contact Form Styling */
+  .contactus-container {
+    background-color: #F5F5F5;
+    color: black;
+    padding: 40px;
+    border-radius: 10px;
+    max-width: 600px;
+    margin: auto;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    text-align: left;
+  }
+  
+  .contactus-container h1 {
+    font-weight: bold;
+  }
+  /* Style the Submit Button */
+.contactus-container button[type="submit"] {
+    font-weight: bold;
+    background-color: #FFD95F;
+    border: none;
+    color: black;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+/* Darker background on hover */
+.contactus-container button[type="submit"]:hover {
+    background-color: #FFB22C; 
+    cursor: pointer;
+}
+
+  .map-container {
+    width: 100%;
+    height: auto;
+}
+
+footer a:hover {
+    text-decoration: underline;
+    color: #f0f0f0;
+}

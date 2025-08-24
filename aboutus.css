@@ -1,0 +1,53 @@
+/* Custom hover effect */
+.nav-item .nav-link:hover {
+    background-color: #3C3D37;
+    border-radius: 3px;
+    transition: background-color 0.3s ease-in-out;
+}
+
+body {
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+
+section.bg-dark {
+  background-color: #111 !important;
+}
+.img-fluid {
+  transition: transform 0.3s ease;
+}
+.img-fluid:hover {
+  transform: scale(1.03);
+}
+
+  .section-title {
+    text-align: center;
+    padding: 40px 0 20px;
+    font-size: 2.5rem;
+    font-weight: bold;
+  }
+
+  .carousel-inner p {
+    font-style: italic;
+  }
+  
+  
+  .testimonial-card {
+    background-color: #1c1c1c;
+    border-radius: 16px;
+    transition: all 0.3s ease-in-out;
+  }
+  .testimonial-card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 20px rgba(255, 255, 255, 0.1);
+  }
+  .stars {
+    font-size: 1.2rem;
+    color: #ffc107;
+  }
+
+  footer a:hover {
+    text-decoration: underline;
+    color: #f0f0f0;
+}

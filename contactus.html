@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>FitZone.lk</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="bootstrap-5.3.3-dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="contactus.css">
+
+   <!-- AOS Library -->
+   <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+   <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+
+   <!-- Font Awesome for icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- Navigation Bar -->
+<nav class="navbar navbar-expand-lg bg-black navbar-dark sticky-top">
+  <div class="container">
+    <!-- Logo and Website Name -->
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="logo.jpg" alt="logo" width="150px" height="150px" class="me-5">
+      <span class="fw-bold display-6">FitZone Fitness</span>
+    </a>
+
+    <!-- Mobile Toggle Button -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Navbar Links -->
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item mx-2">
+          <a class="nav-link active fw-bold" href="home.html">Home</a>
+        </li>
+        <li class="nav-item mx-2">
+          <a class="nav-link active fw-bold" href="aboutus.html">About Us</a>
+        </li>
+        <li class="nav-item dropdown mx-2">
+          <a class="nav-link dropdown-toggle active fw-bold" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Services
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="services.html#group_training">Trainings</a></li>
+            <li><a class="dropdown-item" href="services.html#nutrition">Nutrition Plans</a></li>
+            <li><a class="dropdown-item" href="services.html#trainers">Trainers</a></li>
+          </ul>
+        </li>
+        <li class="nav-item mx-2">
+          <a class="nav-link active fw-bold" href="membership.html">Membership</a>
+        </li>
+        <li class="nav-item mx-2">
+          <a class="nav-link fw-bold active" href="#">Contact Us</a>
+        </li>
+        <li class="nav-item mx-2">
+          <a class="nav-link active fw-bold" href="others.html">Others</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="main">
+  <div class="image-container position-relative">
+    <img src="co1.jpeg" class="img-fluid mx-auto p-2" style="width: 1300px;" alt="back">
+    
+    <!-- Paragraph on image -->
+    <div class="position-absolute top-50 start-50 translate-middle text-white text-center bg-dark bg-opacity-50 p-3 rounded">
+      <h3>We're here to help! Feel free to reach out to us with any questions, feedback, or support requests. Our team is ready to assist you and ensure you have the best experience possible.</h3>
+    </div>
+  </div>
+</div>
+<br><br><br>
+
+<div class="description">
+    <h1 class="text-white text-center mb-4" data-aos="fade-down">Why you choose us</h1>
+    <p class="section-subtitle text-center mb-5" data-aos="fade-left" data-aos-delay="400">FitZone Fitness Center stands out as the perfect fitness destination for individuals of all ages and fitness levels. With state-of-the-art equipment, certified trainers, and a friendly, <br>motivating environment, we are committed to helping you achieve your health and wellness goals. Whether you're just starting your fitness journey or looking to push your limits, <br>FitZone Fitness Center offers personalized support and a variety of programs to keep you inspired and on track.</p>
+  </div>
+
+  <div class="container my-5">
+    <div class="row justify-content-center">
+  
+      <!-- Box 1: Call Us -->
+      <div class="col-md-3 m-3" data-aos="zoom-in" data-aos-delay="200">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body text-center">
+            <h4 class="card-title fw-bold">Give Us a Call</h4>
+            <p class="fs-5 mb-1">📞 077 616 7857</p>
+            <p class="text-muted">From Monday to Sunday<br>6.00am to 9.30pm</p>
+          </div>
+        </div>
+      </div>
+  
+      <!-- Box 2: WhatsApp Us -->
+      <div class="col-md-3 m-3" data-aos="zoom-in" data-aos-delay="200">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body text-center">
+            <h4 class="card-title fw-bold">WhatsApp Us</h4>
+            <p class="fs-5 mb-1">💬 077 616 7857</p>
+            <p class="text-muted">We will reply to your messages as soon as possible.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Box 3: Email -->
+      <div class="col-md-3 m-2" data-aos="zoom-in" data-aos-delay="200">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body text-center">
+            <h4 class="card-title fw-bold">Contact Us</h4>
+            <p class="fs-5 mb-1">📧 info@fitzone.lk</p>
+            <p class="text-muted">Available Monday to Sunday</p>
+          </div>
+        </div>
+      </div>
+  
+    </div>
+  </div>
+  
+  
+
+<!-- Contact Form -->
+<div class="container mt-5 contactus-container" data-aos="fade-up">
+  <h1 class="text-center mb-4">Contact Us</h1>
+  <form action="contactus.php" method="POST">
+    <div class="mb-3">
+      <label for="fullname" class="form-label">Full Name</label>
+      <input type="text" class="form-control" id="fullname" name="name" placeholder="Enter your full name" required>
+    </div>
+
+    <div class="mb-3">
+      <label for="email" class="form-label">Email address</label>
+      <input type="email" class="form-control" id="email" name="email" placeholder="example@mail.com" required>
+    </div>
+
+    <div class="mb-3">
+      <label for="phoneno" class="form-label">Phone Number</label>
+      <input type="text" class="form-control" id="phoneno" name="phoneno" placeholder="07xxxxxxxx" required>
+    </div>
+
+    <div class="mb-3">
+      <label for="subject" class="form-label">Subject</label>
+      <input type="text" class="form-control" id="subject" name="subject" placeholder="Subject">
+    </div>
+
+    <div class="mb-3">
+      <label for="message" class="form-label">Message</label>
+      <textarea class="form-control" id="message" name="message" rows="4" placeholder="Type your message here..." required></textarea>
+    </div>
+
+    <button type="submit" class="w-100">Submit</button>
+  </form>
+</div><br><br><br>
+
+<!-- Google Map -->
+<div class="container-fluid px-0">
+    <div class="map-container">
+        <h3 class="text-center py-4">Our Location</h3>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7915.703746529507!2d80.34089719034678!3d7.257693870995924!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae316b7a159fd01%3A0xf7cdc3d49f78f117!2sKegalle%20Town!5e0!3m2!1sen!2slk!4v1744912309406!5m2!1sen!2slk"
+                width="100%" height="500" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+</div><br><br><br>
+
+<!-- Footer -->
+<footer class="text-white pt-5 pb-3" style="background: url('bac.jpg') no-repeat center center / cover;">  
+    <div class="container">
+      <div class="row">
+
+        <div class="col-md-3 mb-4">
+          <h1 class="display-1 fw-bold"><i>FZ</i></h1>
+          <h5><font style="font-weight: bolder; font-family: Georgia, 'Times New Roman', Times, serif;"></font>FitZone Fitness Center</h5>
+          <p class="fst-italic">Stay fit, Stay Healthy Your Target Here!</p>
+        </div>
+
+        <div class="col-md-3 mb-4">
+          <h5 class="fw-bold">Quick links</h5>
+          <ul class="list-unstyled">
+            <li><a href="home.html" class="text-white text-decoration-none">› Home</a></li>
+            <li><a href="aboutus.html" class="text-white text-decoration-none">› About Us</a></li>
+            <li><a href="services.html" class="text-white text-decoration-none">› Services</a></li>
+            <li><a href="membership.html" class="text-white text-decoration-none">› Membership</a></li>
+            <li><a href="#" class="text-white text-decoration-none">› Contact Us</a></li>
+            <li><a href="others.html" class="text-white text-decoration-none">› Others</a></li>
+          </ul>
+        </div>
+
+         <!-- Contact Info -->
+         <div class="col-md-3 mb-4">
+          <h5 class="fw-bold">Information</h5>
+          <p>📞 077 675 8776</p>
+          <p>📍 Kurunegala, Sri Lanka</p>
+          <p>📧 Info@fitzone.lk</p>
+          <p>🕒 Monday to Sunday 6am–9.30pm</p>
+        </div>
+
+        <!-- Social Media -->
+      <div class="col-md-3 mb-4">
+        <h5 class="fw-bold">Social Media</h5>
+        <a href="https://web.facebook.com/" class="btn btn-outline-light btn-sm rounded-circle me-2"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/" class="btn btn-outline-light btn-sm rounded-circle"><i class="fab fa-instagram"></i></a>
+      </div>
+
+      </div>
+      <div class="text-center mt-4 border-top pt-3 small">
+        Copyright © 2025 FitZoneFitnessCenter | All Rights Reserved
+      </div>
+    </div>
+</footer>
+
+<script src="bootstrap-5.3.3-dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+    AOS.init({
+      duration: 1000, // Animation duration in ms
+      once: true // Only animate once when scrolling down
+    });
+  </script>
+
+</body>
+</html>
